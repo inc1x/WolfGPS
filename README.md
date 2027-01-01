@@ -32,11 +32,12 @@ WolfGPS brings location selection, movement controls, route planning, and saved 
   </tr>
 </table>
 
-## Interface preview
+## WolfGPS in action
 
 <p align="center">
-  <img src="media/wolfgps-map-view.svg" alt="WolfGPS map view with location selection and movement modes" width="49%" />
-  <img src="media/wolfgps-route-view.svg" alt="WolfGPS route view with start, destination, stops, distance, and estimated arrival" width="49%" />
+  <img src="https://github.com/user-attachments/assets/b0455fb3-4715-4326-a423-d08107bbb144" alt="WolfGPS interface screenshot 1" width="32%" />
+  <img src="https://github.com/user-attachments/assets/1fba181b-8880-45bc-85c5-96051fcbb240" alt="WolfGPS interface screenshot 2" width="32%" />
+  <img src="https://github.com/user-attachments/assets/10a91418-b202-49f5-97fc-d47227613448" alt="WolfGPS interface screenshot 3" width="32%" />
 </p>
 
 ## Built around the essentials
