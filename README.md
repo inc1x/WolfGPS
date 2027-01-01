@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="media/wolfgps-hero.svg" alt="WolfGPS location and route planning interface" width="100%" />
-</div>
-
 <h1 align="center">WolfGPS</h1>
 
 <p align="center"><strong>Your map. Your route. Your pace.</strong></p>
